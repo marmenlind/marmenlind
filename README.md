@@ -8,6 +8,7 @@ Open to an internship or bachelor's thesis project (exjobb) starting early 2027.
 
 #### Recent work
 
+- **[Marmennnill](https://marmennill.com/)**: A Crystal Programming Language Language Server that performs full semantic analysis with high accuracy while staying fast and low on steady state memory.
 - **[TokenCatalog](https://tokencatalog.dev/md3/)**: Go crawling pipeline ("Source"), component library ("Forge"), and web/MCP service making verified Material Design 3 token data accessible to developers and coding agents. Read the [write-up](https://marmenlind.com/writing/building-token-catalog/).
 - **[TokenFoundry](https://marmenlind.com/projects/token-foundry/)**: Browser-based W3C DTCG design token editor with Figma and GitHub sync.
 - **[Material Motion Lab](https://marmenlind.com/projects/material-motion-lab/)**: Client-side FFmpeg WASM and OpenCV.js tool for measuring UI animation curves.
